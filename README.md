@@ -1,5 +1,4 @@
-# Javeria
-My Developer Portfolio 💜
+![My GitHub Banner](./banner.png)
 
 # 💜 Hello, I'm a Future Developer!
 
